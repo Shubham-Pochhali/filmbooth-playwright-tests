@@ -1,4 +1,4 @@
-#FILMBOOTH (thephotobooth.in) — Automated E2E, Privacy & Cross-Device QA Suite
+# FILMBOOTH (thephotobooth.in) — Automated E2E, Privacy & Cross-Device QA Suite
 
 Automated end-to-end test suite and manual QA documentation for FILMBOOTH—a live, client-side web photobooth serving 10,000+ monthly active users.
 
